@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "numpy>=2.4.3",
+    "submitit>=1.5.4",
 ]
 
 [project.optional-dependencies]
